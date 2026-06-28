@@ -1,0 +1,133 @@
+{
+  "configuration" : { },
+  "description" : "C4 Context Diagram",
+  "documentation" : { },
+  "id" : 1,
+  "lastModifiedDate" : "2026-06-28T00:44:17Z",
+  "model" : {
+    "people" : [ {
+      "description" : "Writes and publishes gaming articles",
+      "id" : "1",
+      "name" : "Publisher",
+      "properties" : {
+        "structurizr.dsl.identifier" : "publisher"
+      },
+      "relationships" : [ {
+        "description" : "Writes and publishes articles",
+        "destinationId" : "4",
+        "id" : "5",
+        "sourceId" : "1",
+        "tags" : "Relationship"
+      } ],
+      "tags" : "Element,Person"
+    }, {
+      "description" : "Reads articles, comments, and subscribes",
+      "id" : "2",
+      "name" : "Reader",
+      "properties" : {
+        "structurizr.dsl.identifier" : "reader"
+      },
+      "relationships" : [ {
+        "description" : "Reads articles, comments, subscribes",
+        "destinationId" : "4",
+        "id" : "6",
+        "sourceId" : "2",
+        "tags" : "Relationship"
+      } ],
+      "tags" : "Element,Person"
+    } ],
+    "softwareSystems" : [ {
+      "description" : "Sends newsletters to subscribers",
+      "documentation" : { },
+      "id" : "3",
+      "name" : "Email System",
+      "properties" : {
+        "structurizr.dsl.identifier" : "emailSystem"
+      },
+      "tags" : "Element,Software System,External"
+    }, {
+      "description" : "Gaming news platform",
+      "documentation" : { },
+      "id" : "4",
+      "name" : "GamingNews",
+      "properties" : {
+        "structurizr.dsl.identifier" : "gamingNews"
+      },
+      "relationships" : [ {
+        "description" : "Sends newsletters via",
+        "destinationId" : "3",
+        "id" : "7",
+        "sourceId" : "4",
+        "tags" : "Relationship"
+      } ],
+      "tags" : "Element,Software System"
+    } ]
+  },
+  "name" : "GamingNews",
+  "properties" : {
+    "structurizr.inspection.error" : "4",
+    "structurizr.dsl" : "d29ya3NwYWNlICJHYW1pbmdOZXdzIiAiQzQgQ29udGV4dCBEaWFncmFtIiB7CgogICAgbW9kZWwgewogICAgICAgIHB1Ymxpc2hlciA9IHBlcnNvbiAiUHVibGlzaGVyIiAiV3JpdGVzIGFuZCBwdWJsaXNoZXMgZ2FtaW5nIGFydGljbGVzIgogICAgICAgIHJlYWRlciA9IHBlcnNvbiAiUmVhZGVyIiAiUmVhZHMgYXJ0aWNsZXMsIGNvbW1lbnRzLCBhbmQgc3Vic2NyaWJlcyIKCiAgICAgICAgZW1haWxTeXN0ZW0gPSBzb2Z0d2FyZVN5c3RlbSAiRW1haWwgU3lzdGVtIiAiU2VuZHMgbmV3c2xldHRlcnMgdG8gc3Vic2NyaWJlcnMiICJFeHRlcm5hbCIKCiAgICAgICAgZ2FtaW5nTmV3cyA9IHNvZnR3YXJlU3lzdGVtICJHYW1pbmdOZXdzIiAiR2FtaW5nIG5ld3MgcGxhdGZvcm0iIHsKICAgICAgICB9CgogICAgICAgIHB1Ymxpc2hlciAtPiBnYW1pbmdOZXdzICJXcml0ZXMgYW5kIHB1Ymxpc2hlcyBhcnRpY2xlcyIKICAgICAgICByZWFkZXIgLT4gZ2FtaW5nTmV3cyAiUmVhZHMgYXJ0aWNsZXMsIGNvbW1lbnRzLCBzdWJzY3JpYmVzIgogICAgICAgIGdhbWluZ05ld3MgLT4gZW1haWxTeXN0ZW0gIlNlbmRzIG5ld3NsZXR0ZXJzIHZpYSIKICAgIH0KCiAgICB2aWV3cyB7CiAgICAgICAgc3lzdGVtQ29udGV4dCBnYW1pbmdOZXdzICJDb250ZXh0IiB7CiAgICAgICAgICAgIGluY2x1ZGUgKgogICAgICAgICAgICBhdXRvTGF5b3V0CiAgICAgICAgfQoKICAgICAgICBzdHlsZXMgewogICAgICAgICAgICBlbGVtZW50ICJQZXJzb24iIHsKICAgICAgICAgICAgICAgIHNoYXBlIFBlcnNvbgogICAgICAgICAgICAgICAgYmFja2dyb3VuZCAjMUQ5RTc1CiAgICAgICAgICAgICAgICBjb2xvciAjZmZmZmZmCiAgICAgICAgICAgIH0KICAgICAgICAgICAgZWxlbWVudCAiU29mdHdhcmUgU3lzdGVtIiB7CiAgICAgICAgICAgICAgICBiYWNrZ3JvdW5kICM1MzRBQjcKICAgICAgICAgICAgICAgIGNvbG9yICNmZmZmZmYKICAgICAgICAgICAgfQogICAgICAgICAgICBlbGVtZW50ICJFeHRlcm5hbCIgewogICAgICAgICAgICAgICAgYmFja2dyb3VuZCAjODg4NzgwCiAgICAgICAgICAgICAgICBjb2xvciAjZmZmZmZmCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0=",
+    "structurizr.inspection.info" : "0",
+    "structurizr.inspection.ignore" : "0",
+    "structurizr.inspection.warning" : "0"
+  },
+  "views" : {
+    "configuration" : {
+      "styles" : {
+        "elements" : [ {
+          "background" : "#888780",
+          "color" : "#ffffff",
+          "tag" : "External"
+        }, {
+          "background" : "#1d9e75",
+          "color" : "#ffffff",
+          "shape" : "Person",
+          "tag" : "Person"
+        }, {
+          "background" : "#534ab7",
+          "color" : "#ffffff",
+          "tag" : "Software System"
+        } ]
+      },
+      "terminology" : { }
+    },
+    "systemContextViews" : [ {
+      "automaticLayout" : {
+        "edgeSeparation" : 50,
+        "nodeSeparation" : 50,
+        "rankDirection" : "LeftRight",
+        "rankSeparation" : 100,
+        "vertices" : true
+      },
+      "elements" : [ {
+        "id" : "1",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "2",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "3",
+        "x" : 0,
+        "y" : 0
+      }, {
+        "id" : "4",
+        "x" : 0,
+        "y" : 0
+      } ],
+      "enterpriseBoundaryVisible" : true,
+      "key" : "Context",
+      "name" : "System Context View: GamingNews",
+      "order" : 1,
+      "relationships" : [ {
+        "id" : "5"
+      }, {
+        "id" : "6"
+      }, {
+        "id" : "7"
+      } ],
+      "softwareSystemId" : "4"
+    } ]
+  }
+}
